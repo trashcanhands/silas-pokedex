@@ -411,12 +411,10 @@ func _build_collection_page() -> Control:
 	share.add_theme_constant_override("separation", 8)
 	left.add_child(share)
 	var copy_btn := _button("COPY" if phone else "COPY CARDS", _on_copy_collection)
-	var paste_btn := _button("PASTE" if phone else "PASTE CARDS", _on_paste_collection)
 	var sync_btn := _button("SYNC", _open_sync)
-	copy_btn.tooltip_text = "Copy the whole binder as text, to move it to another device"
-	paste_btn.tooltip_text = "Replace this binder with a collection copied from another device"
+	copy_btn.tooltip_text = "Copy the whole binder as text, to keep as a backup"
 	sync_btn.tooltip_text = "Keep this binder in step with the other devices over the internet"
-	for b in [copy_btn, paste_btn, sync_btn]:
+	for b in [copy_btn, sync_btn]:
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL if phone else Control.SIZE_FILL
 		share.add_child(b)
 
@@ -445,32 +443,7 @@ func _build_collection_page() -> Control:
 
 func _on_copy_collection() -> void:
 	DisplayServer.clipboard_set(store.export_text())
-	_status("Copied %d cards. Paste them into a message or note, then PASTE CARDS on the other device." % store.total_cards())
-
-
-func _on_paste_collection() -> void:
-	var text := DisplayServer.clipboard_get()
-	var data := Store.parse_shared(text)
-	if data.is_empty():
-		var why := Store.shared_problem(text)
-		_status(why)
-		var peek := Store.clean_shared(text)
-		var tail := ""
-		if peek.length() > 0:
-			tail = "\n\nStarts with: %s\nEnds with: %s" % [peek.left(40), peek.right(40)]
-		_notice(why + tail)
-		return
-	var entries: Array = data.get("cards", [])
-	_confirm("Replace everything in this binder with the pasted collection (%d different cards)? The current one is backed up first." % entries.size(), func() -> void: _apply_paste(text))
-
-
-func _apply_paste(text: String) -> void:
-	var n := store.import_text(text)
-	if n < 0:
-		_status("Couldn't read the pasted collection.")
-		return
-	_status("Pasted %d different cards. Filling in pictures and details..." % n)
-	_backfill_details()
+	_status("Copied %d cards as text. Paste them into a note or file to keep as a backup." % store.total_cards())
 
 
 func _refresh_collection() -> void:

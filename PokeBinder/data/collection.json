@@ -1,0 +1,2982 @@
+{
+	"cards": [
+		{
+			"abilities": [],
+			"added": "2026-12-01T11:49:03",
+			"attacks": [
+				"Psyshock"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 30,
+			"id": "base4-65",
+			"image": "https://assets.tcgdex.net/en/base/base4/65",
+			"key": "id:base4-65",
+			"local_id": "65",
+			"matched": true,
+			"name": "Abra",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "base4",
+			"set_name": "Base Set 2",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Psychic"
+			],
+			"u": 1796143743148
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:37:40",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "me02.5-181",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/181",
+			"key": "id:me02.5-181",
+			"local_id": "181",
+			"matched": true,
+			"name": "Air Balloon",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "",
+			"trainer_type": "Tool",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Tempting Tune"
+			],
+			"added": "2026-11-30T17:37:59",
+			"attacks": [
+				"Glide"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Swablu",
+			"hp": 90,
+			"id": "swsh7-106",
+			"image": "https://assets.tcgdex.net/en/swsh/swsh7/106",
+			"key": "id:swsh7-106",
+			"local_id": "106",
+			"matched": true,
+			"name": "Altaria",
+			"qty": 1,
+			"rarity": "Rare",
+			"reg_mark": "E",
+			"set_id": "swsh7",
+			"set_name": "Evolving Skies",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Dragon"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Hide 'n' Sneak"
+			],
+			"added": "2026-11-30T17:52:48",
+			"attacks": [
+				"Puppet Pull"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Shuppet",
+			"hp": 80,
+			"id": "me05-034",
+			"image": "https://assets.tcgdex.net/en/me/me05/034",
+			"key": "id:me05-034",
+			"local_id": "034",
+			"matched": true,
+			"name": "Banette",
+			"qty": 2,
+			"rarity": "Uncommon",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Psychic"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:15:51",
+			"attacks": [
+				"Hyper Voice"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Popplio",
+			"hp": 90,
+			"id": "me05-019",
+			"image": "https://assets.tcgdex.net/en/me/me05/019",
+			"key": "id:me05-019",
+			"local_id": "019",
+			"matched": true,
+			"name": "Brionne",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Water"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:28:12",
+			"attacks": [
+				"Gentle Slap",
+				"Metal Block"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Bronzor",
+			"hp": 130,
+			"id": "me05-064",
+			"image": "https://assets.tcgdex.net/en/me/me05/064",
+			"key": "id:me05-064",
+			"local_id": "064",
+			"matched": true,
+			"name": "Bronzong",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Metal"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:50:05",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "me02.5-184",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/184",
+			"key": "id:me02.5-184",
+			"local_id": "184",
+			"matched": true,
+			"name": "Buddy-Buddy Poffin",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "H",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "",
+			"trainer_type": "Item",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:30:51",
+			"attacks": [
+				"Leech Seed"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 40,
+			"id": "lc-68",
+			"image": "https://assets.tcgdex.net/en/lc/lc/68",
+			"key": "id:lc-68",
+			"local_id": "68",
+			"matched": true,
+			"name": "Bulbasaur",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "lc",
+			"set_name": "Legendary Collection",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:39:41",
+			"attacks": [
+				"Roasting Burn",
+				"Power Stomp"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Numel",
+			"hp": 140,
+			"id": "me02.5-028",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/028",
+			"key": "id:me02.5-028",
+			"local_id": "028",
+			"matched": true,
+			"name": "Camerupt",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Fire"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:17:03",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "me02.5-185",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/185",
+			"key": "id:me02.5-185",
+			"local_id": "185",
+			"matched": true,
+			"name": "Canari",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "",
+			"trainer_type": "Supporter",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:51:50",
+			"attacks": [
+				"Combustion Chain",
+				"Heat Blast"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Lampent",
+			"hp": 150,
+			"id": "sv03-038",
+			"image": "https://assets.tcgdex.net/en/sv/sv03/038",
+			"key": "id:sv03-038",
+			"local_id": "038",
+			"matched": true,
+			"name": "Chandelure",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "G",
+			"set_id": "sv03",
+			"set_name": "Obsidian Flames",
+			"stage": "Stage2",
+			"trainer_type": "",
+			"types": [
+				"Fire"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:50:37",
+			"attacks": [
+				"Heat Blast"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Charmander",
+			"hp": 100,
+			"id": "me02.5-021",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/021",
+			"key": "id:me02.5-021",
+			"local_id": "021",
+			"matched": true,
+			"name": "Charmeleon",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "J",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Fire"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:41:41",
+			"attacks": [
+				"Hide",
+				"Flop"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 40,
+			"id": "30th-006",
+			"image": "https://assets.tcgdex.net/en/me/30th/006",
+			"key": "id:30th-006",
+			"local_id": "006",
+			"matched": true,
+			"name": "Cherubi",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "30th",
+			"set_name": "30th Celebration",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:38:37",
+			"attacks": [
+				"Feint"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 70,
+			"id": "sv04.5-051",
+			"image": "https://assets.tcgdex.net/en/sv/sv04.5/051",
+			"key": "id:sv04.5-051",
+			"local_id": "051",
+			"matched": true,
+			"name": "Clobbopus",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "G",
+			"set_id": "sv04.5",
+			"set_name": "Paldean Fates",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fighting"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:14:59",
+			"attacks": [
+				"Star Protection"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Cosmog",
+			"hp": 90,
+			"id": "cel25-14",
+			"image": "https://assets.tcgdex.net/en/swsh/cel25/14",
+			"key": "id:cel25-14",
+			"local_id": "14",
+			"matched": true,
+			"name": "Cosmoem",
+			"qty": 1,
+			"rarity": "Rare",
+			"reg_mark": "E",
+			"set_id": "cel25",
+			"set_name": "Celebrations",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Psychic"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:38:58",
+			"attacks": [
+				"Push Down"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Antique Skull Fossil",
+			"hp": 100,
+			"id": "me05-044",
+			"image": "https://assets.tcgdex.net/en/me/me05/044",
+			"key": "id:me05-044",
+			"local_id": "044",
+			"matched": true,
+			"name": "Cranidos",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Fighting"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:38:25",
+			"attacks": [
+				"Vise Grip",
+				"Cutting Riposte"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Corphish",
+			"hp": 130,
+			"id": "me01-085",
+			"image": "https://assets.tcgdex.net/en/me/me01/085",
+			"key": "id:me01-085",
+			"local_id": "085",
+			"matched": true,
+			"name": "Crawdaunt",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me01",
+			"set_name": "Mega Evolution",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Darkness"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:02:23",
+			"attacks": [
+				"Rock Hurl"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 70,
+			"id": "me02.5-109",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/109",
+			"key": "id:me02.5-109",
+			"local_id": "109",
+			"matched": true,
+			"name": "Cynthia's Gible",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fighting"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:28:48",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "me05-075",
+			"image": "https://assets.tcgdex.net/en/me/me05/075",
+			"key": "id:me05-075",
+			"local_id": "075",
+			"matched": true,
+			"name": "Dark Bell",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "",
+			"trainer_type": "Item",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Matter Exchange"
+			],
+			"added": "2026-12-01T10:41:10",
+			"attacks": [
+				"Mind Shock"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Abra",
+			"hp": 50,
+			"id": "base5-39",
+			"image": "https://assets.tcgdex.net/en/base/base5/39",
+			"key": "id:base5-39",
+			"local_id": "39",
+			"matched": true,
+			"name": "Dark Kadabra",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "",
+			"set_id": "base5",
+			"set_name": "Team Rocket",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Psychic"
+			],
+			"u": 1796139670051
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:39:42",
+			"attacks": [],
+			"category": "Energy",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "sm1-170",
+			"image": "https://assets.tcgdex.net/en/sm/sm1/170",
+			"key": "id:sm1-170",
+			"local_id": "170",
+			"matched": true,
+			"name": "Darkness Energy",
+			"qty": 10,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "sm1",
+			"set_name": "Sun & Moon",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Darkness"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:41:51",
+			"attacks": [
+				"Stock Up on Feathers",
+				"Power Shot"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Dartrix",
+			"hp": 150,
+			"id": "sv06.5-005",
+			"image": "https://assets.tcgdex.net/en/sv/sv06.5/005",
+			"key": "id:sv06.5-005",
+			"local_id": "005",
+			"matched": true,
+			"name": "Decidueye",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "H",
+			"set_id": "sv06.5",
+			"set_name": "Shrouded Fable",
+			"stage": "Stage2",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Evolutionary Guidance"
+			],
+			"added": "2026-11-30T17:22:18",
+			"attacks": [
+				"Tail Snap"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Dratini",
+			"hp": 100,
+			"id": "me02.5-151",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/151",
+			"key": "id:me02.5-151",
+			"local_id": "151",
+			"matched": true,
+			"name": "Dragonair",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Dragon"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:20:34",
+			"attacks": [
+				"Call for Family",
+				"Dig Claws"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 70,
+			"id": "me05-046",
+			"image": "https://assets.tcgdex.net/en/me/me05/046",
+			"key": "id:me05-046",
+			"local_id": "046",
+			"matched": true,
+			"name": "Drilbur",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fighting"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Dynamotor"
+			],
+			"added": "2026-11-30T17:46:35",
+			"attacks": [
+				"Electric Ball"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Tynamo",
+			"hp": 90,
+			"id": "me02.5-060",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/060",
+			"key": "id:me02.5-060",
+			"local_id": "060",
+			"matched": true,
+			"name": "Eelektrik",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Lightning"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:05:02",
+			"attacks": [
+				"Collect",
+				"Bite"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 60,
+			"id": "swsh4-51",
+			"image": "https://assets.tcgdex.net/en/swsh/swsh4/51",
+			"key": "id:swsh4-51",
+			"local_id": "51",
+			"matched": true,
+			"name": "Electrike",
+			"qty": 3,
+			"rarity": "Common",
+			"reg_mark": "D",
+			"set_id": "swsh4",
+			"set_name": "Vivid Voltage",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Lightning"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:18:29",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "swsh12.5-127",
+			"image": "https://assets.tcgdex.net/en/swsh/swsh12.5/127",
+			"key": "id:swsh12.5-127",
+			"local_id": "127",
+			"matched": true,
+			"name": "Energy Retrieval",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "swsh12.5",
+			"set_name": "Crown Zenith",
+			"stage": "",
+			"trainer_type": "Item",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Gathering of Blossoms"
+			],
+			"added": "2026-11-30T17:43:27",
+			"attacks": [
+				"Bind"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 80,
+			"id": "me02.5-007",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/007",
+			"key": "id:me02.5-007",
+			"local_id": "007",
+			"matched": true,
+			"name": "Erika's Tangela",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:47:37",
+			"attacks": [
+				"Steady Firebreathing"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 80,
+			"id": "sv10-035",
+			"image": "https://assets.tcgdex.net/en/sv/sv10/035",
+			"key": "id:sv10-035",
+			"local_id": "035",
+			"matched": true,
+			"name": "Ethan's Slugma",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "sv10",
+			"set_name": "Destined Rivals",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fire"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:04:21",
+			"attacks": [
+				"Piercing Drill",
+				"Rock Tumble"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Drilbur",
+			"hp": 270,
+			"id": "sv10.5b-046",
+			"image": "https://assets.tcgdex.net/en/sv/sv10.5b/046",
+			"key": "id:sv10.5b-046",
+			"local_id": "046",
+			"matched": true,
+			"name": "Excadrill ex",
+			"qty": 1,
+			"rarity": "Double rare",
+			"reg_mark": "I",
+			"set_id": "sv10.5b",
+			"set_name": "Black Bolt",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Fighting"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:09:13",
+			"attacks": [
+				"Bullet Seed"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 50,
+			"id": "sm9-8",
+			"image": "https://assets.tcgdex.net/en/sm/sm9/8",
+			"key": "id:sm9-8",
+			"local_id": "8",
+			"matched": true,
+			"name": "Exeggcute",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "sm9",
+			"set_name": "Team Up",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:54:28",
+			"attacks": [
+				"Psychic",
+				"Hammer In"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Exeggcute",
+			"hp": 140,
+			"id": "sv03.5-103",
+			"image": "https://assets.tcgdex.net/en/sv/sv03.5/103",
+			"key": "id:sv03.5-103",
+			"local_id": "103",
+			"matched": true,
+			"name": "Exeggutor",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "G",
+			"set_id": "sv03.5",
+			"set_name": "151",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:31:44",
+			"attacks": [],
+			"category": "Energy",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "sm1-172",
+			"image": "https://assets.tcgdex.net/en/sm/sm1/172",
+			"key": "id:sm1-172",
+			"local_id": "172",
+			"matched": true,
+			"name": "Fairy Energy",
+			"qty": 2,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "sm1",
+			"set_name": "Sun & Moon",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fairy"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:39:21",
+			"attacks": [],
+			"category": "Energy",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "sm1-169",
+			"image": "https://assets.tcgdex.net/en/sm/sm1/169",
+			"key": "id:sm1-169",
+			"local_id": "169",
+			"matched": true,
+			"name": "Fighting Energy",
+			"qty": 6,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "sm1",
+			"set_name": "Sun & Moon",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fighting"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:52:26",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "me02.5-187",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/187",
+			"key": "id:me02.5-187",
+			"local_id": "187",
+			"matched": true,
+			"name": "Fighting Gong",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "",
+			"trainer_type": "Item",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:39:14",
+			"attacks": [],
+			"category": "Energy",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "sm1-165",
+			"image": "https://assets.tcgdex.net/en/sm/sm1/165",
+			"key": "id:sm1-165",
+			"local_id": "165",
+			"matched": true,
+			"name": "Fire Energy",
+			"qty": 9,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "sm1",
+			"set_name": "Sun & Moon",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fire"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:30:25",
+			"attacks": [
+				"Little Grudge",
+				"Nightmare"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 40,
+			"id": "xy12-47",
+			"image": "https://assets.tcgdex.net/en/xy/xy12/47",
+			"key": "id:xy12-47",
+			"local_id": "47",
+			"matched": true,
+			"name": "Gastly",
+			"qty": 2,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "xy12",
+			"set_name": "Evolutions",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Psychic"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Damp"
+			],
+			"added": "2026-11-30T17:50:24",
+			"attacks": [
+				"Hydro Pump"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Psyduck",
+			"hp": 120,
+			"id": "me02.5-040",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/040",
+			"key": "id:me02.5-040",
+			"local_id": "040",
+			"matched": true,
+			"name": "Golduck",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Water"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:18:45",
+			"attacks": [
+				"Slow-Acting Syncope",
+				"Mach Cross"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Clobbopus",
+			"hp": 120,
+			"id": "sv04.5-052",
+			"image": "https://assets.tcgdex.net/en/sv/sv04.5/052",
+			"key": "id:sv04.5-052",
+			"local_id": "052",
+			"matched": true,
+			"name": "Grapploct",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "G",
+			"set_id": "sv04.5",
+			"set_name": "Paldean Fates",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Fighting"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:39:01",
+			"attacks": [],
+			"category": "Energy",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "sm1-164",
+			"image": "https://assets.tcgdex.net/en/sm/sm1/164",
+			"key": "id:sm1-164",
+			"local_id": "164",
+			"matched": true,
+			"name": "Grass Energy",
+			"qty": 8,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "sm1",
+			"set_name": "Sun & Moon",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:11:50",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "swsh3.5-52",
+			"image": "https://assets.tcgdex.net/en/swsh/swsh3.5/52",
+			"key": "id:swsh3.5-52",
+			"local_id": "52",
+			"matched": true,
+			"name": "Great Ball",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "D",
+			"set_id": "swsh3.5",
+			"set_name": "Champion's Path",
+			"stage": "",
+			"trainer_type": "Item",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:35:07",
+			"attacks": [
+				"String Shot"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 70,
+			"id": "me05-002",
+			"image": "https://assets.tcgdex.net/en/me/me05/002",
+			"key": "id:me05-002",
+			"local_id": "002",
+			"matched": true,
+			"name": "Grubbin",
+			"qty": 2,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Evidence Gathering"
+			],
+			"added": "2026-11-30T17:31:59",
+			"attacks": [
+				"Bite"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Yungoos",
+			"hp": 100,
+			"id": "me01-110",
+			"image": "https://assets.tcgdex.net/en/me/me01/110",
+			"key": "id:me01-110",
+			"local_id": "110",
+			"matched": true,
+			"name": "Gumshoos",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me01",
+			"set_name": "Mega Evolution",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Colorless"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:08:54",
+			"attacks": [
+				"Shove",
+				"Muscular Slap"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Makuhita",
+			"hp": 140,
+			"id": "swsh11-098",
+			"image": "https://assets.tcgdex.net/en/swsh/swsh11/098",
+			"key": "id:swsh11-098",
+			"local_id": "098",
+			"matched": true,
+			"name": "Hariyama",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "F",
+			"set_id": "swsh11",
+			"set_name": "Lost Origin",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Fighting"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:12:06",
+			"attacks": [
+				"Dark Slumber"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Gastly",
+			"hp": 80,
+			"id": "sv04.5-056",
+			"image": "https://assets.tcgdex.net/en/sv/sv04.5/056",
+			"key": "id:sv04.5-056",
+			"local_id": "056",
+			"matched": true,
+			"name": "Haunter",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "G",
+			"set_id": "sv04.5",
+			"set_name": "Paldean Fates",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Darkness"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:33:58",
+			"attacks": [
+				"Scratch",
+				"Swirling Resentment"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 120,
+			"id": "30th-123",
+			"image": "https://assets.tcgdex.net/en/me/30th/123",
+			"key": "id:30th-123",
+			"local_id": "123",
+			"matched": true,
+			"name": "Hisuian Zoroark",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "30th",
+			"set_name": "30th Celebration",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Colorless"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:13:43",
+			"attacks": [
+				"Fickle Spitting"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 110,
+			"id": "me02.5-177",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/177",
+			"key": "id:me02.5-177",
+			"local_id": "177",
+			"matched": true,
+			"name": "Hop's Cramorant",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Colorless"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:25:06",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "sv04.5-080",
+			"image": "https://assets.tcgdex.net/en/sv/sv04.5/080",
+			"key": "id:sv04.5-080",
+			"local_id": "080",
+			"matched": true,
+			"name": "Iono",
+			"qty": 3,
+			"rarity": "Uncommon",
+			"reg_mark": "G",
+			"set_id": "sv04.5",
+			"set_name": "Paldean Fates",
+			"stage": "",
+			"trainer_type": "Supporter",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:52:10",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "me02.5-190",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/190",
+			"key": "id:me02.5-190",
+			"local_id": "190",
+			"matched": true,
+			"name": "Iris's Fighting Spirit",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "",
+			"trainer_type": "Supporter",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:20:00",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "me03-075",
+			"image": "https://assets.tcgdex.net/en/me/me03/075",
+			"key": "id:me03-075",
+			"local_id": "075",
+			"matched": true,
+			"name": "Jacinthe",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "J",
+			"set_id": "me03",
+			"set_name": "Perfect Order",
+			"stage": "",
+			"trainer_type": "Supporter",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:53:03",
+			"attacks": [
+				"Intense Kiss",
+				"Psy Bolt"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 100,
+			"id": "me05-032",
+			"image": "https://assets.tcgdex.net/en/me/me05/032",
+			"key": "id:me05-032",
+			"local_id": "032",
+			"matched": true,
+			"name": "Jynx",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Psychic"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Psychic Draw"
+			],
+			"added": "2026-11-30T18:10:01",
+			"attacks": [
+				"Super Psy Bolt"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Abra",
+			"hp": 80,
+			"id": "me01-055",
+			"image": "https://assets.tcgdex.net/en/me/me01/055",
+			"key": "id:me01-055",
+			"local_id": "055",
+			"matched": true,
+			"name": "Kadabra",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me01",
+			"set_name": "Mega Evolution",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Psychic"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:51:10",
+			"attacks": [
+				"Stiffen",
+				"Poison Powder"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Weedle",
+			"hp": 80,
+			"id": "xy12-6",
+			"image": "https://assets.tcgdex.net/en/xy/xy12/6",
+			"key": "id:xy12-6",
+			"local_id": "6",
+			"matched": true,
+			"name": "Kakuna",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "",
+			"set_id": "xy12",
+			"set_name": "Evolutions",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:06:08",
+			"attacks": [
+				"Foul Gas"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 50,
+			"id": "base1-51",
+			"image": "https://assets.tcgdex.net/en/base/base1/51",
+			"key": "id:base1-51",
+			"local_id": "51",
+			"matched": true,
+			"name": "Koffing",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "base1",
+			"set_name": "Base Set",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:29:10",
+			"attacks": [
+				"Hydro Pump"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 140,
+			"id": "30th-019",
+			"image": "https://assets.tcgdex.net/en/me/30th/019",
+			"key": "id:30th-019",
+			"local_id": "019",
+			"matched": true,
+			"name": "Kyogre",
+			"qty": 1,
+			"rarity": "Rare",
+			"reg_mark": "J",
+			"set_id": "30th",
+			"set_name": "30th Celebration",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Water"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:17:42",
+			"attacks": [
+				"Flap",
+				"Razor Wing"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Larry's Starly",
+			"hp": 90,
+			"id": "me02.5-169",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/169",
+			"key": "id:me02.5-169",
+			"local_id": "169",
+			"matched": true,
+			"name": "Larry's Staravia",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "J",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Colorless"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:38:09",
+			"attacks": [],
+			"category": "Energy",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "sm1-167",
+			"image": "https://assets.tcgdex.net/en/sm/sm1/167",
+			"key": "id:sm1-167",
+			"local_id": "167",
+			"matched": true,
+			"name": "Lightning Energy",
+			"qty": 9,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "sm1",
+			"set_name": "Sun & Moon",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Lightning"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:14:32",
+			"attacks": [
+				"Will-O-Wisp"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 70,
+			"id": "me05-036",
+			"image": "https://assets.tcgdex.net/en/me/me05/036",
+			"key": "id:me05-036",
+			"local_id": "036",
+			"matched": true,
+			"name": "Litwick",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Psychic"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:41:11",
+			"attacks": [
+				"Call for Family",
+				"Live Coal"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 60,
+			"id": "sv06-036",
+			"image": "https://assets.tcgdex.net/en/sv/sv06/036",
+			"key": "id:sv06-036",
+			"local_id": "036",
+			"matched": true,
+			"name": "Litwick",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "H",
+			"set_id": "sv06",
+			"set_name": "Twilight Masquerade",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fire"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:54:11",
+			"attacks": [
+				"Mega Drain"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Lotad",
+			"hp": 90,
+			"id": "me02-006",
+			"image": "https://assets.tcgdex.net/en/me/me02/006",
+			"key": "id:me02-006",
+			"local_id": "006",
+			"matched": true,
+			"name": "Lombre",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me02",
+			"set_name": "Phantasmal Flames",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Excited Heal"
+			],
+			"added": "2026-11-30T17:54:59",
+			"attacks": [
+				"Lunge Out"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Lombre",
+			"hp": 160,
+			"id": "me02-095",
+			"image": "https://assets.tcgdex.net/en/me/me02/095",
+			"key": "id:me02-095",
+			"local_id": "095",
+			"matched": true,
+			"name": "Ludicolo",
+			"qty": 1,
+			"rarity": "Illustration rare",
+			"reg_mark": "I",
+			"set_id": "me02",
+			"set_name": "Phantasmal Flames",
+			"stage": "Stage2",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:21:01",
+			"attacks": [
+				"Fire Punch",
+				"Flamethrower"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 50,
+			"id": "base1-36",
+			"image": "https://assets.tcgdex.net/en/base/base1/36",
+			"key": "id:base1-36",
+			"local_id": "36",
+			"matched": true,
+			"name": "Magmar",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "",
+			"set_id": "base1",
+			"set_name": "Base Set",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fire"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:13:30",
+			"attacks": [
+				"Corkscrew Punch",
+				"Confront"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 80,
+			"id": "me01-072",
+			"image": "https://assets.tcgdex.net/en/me/me01/072",
+			"key": "id:me01-072",
+			"local_id": "072",
+			"matched": true,
+			"name": "Makuhita",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me01",
+			"set_name": "Mega Evolution",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fighting"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:06:22",
+			"attacks": [
+				"Wreck",
+				"Blizzard Edge"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Piloswine",
+			"hp": 180,
+			"id": "me02-025",
+			"image": "https://assets.tcgdex.net/en/me/me02/025",
+			"key": "id:me02-025",
+			"local_id": "025",
+			"matched": true,
+			"name": "Mamoswine",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02",
+			"set_name": "Phantasmal Flames",
+			"stage": "Stage2",
+			"trainer_type": "",
+			"types": [
+				"Water"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:53:18",
+			"attacks": [
+				"Bone Sniper",
+				"Blasting Wind"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Vullaby",
+			"hp": 120,
+			"id": "me05-050",
+			"image": "https://assets.tcgdex.net/en/me/me05/050",
+			"key": "id:me05-050",
+			"local_id": "050",
+			"matched": true,
+			"name": "Mandibuzz",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Darkness"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:29:40",
+			"attacks": [
+				"Flashing Barrier",
+				"Sonic Edge"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Electrike",
+			"hp": 120,
+			"id": "me05-024",
+			"image": "https://assets.tcgdex.net/en/me/me05/024",
+			"key": "id:me05-024",
+			"local_id": "024",
+			"matched": true,
+			"name": "Manectric",
+			"qty": 2,
+			"rarity": "Uncommon",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Lightning"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:30:00",
+			"attacks": [
+				"Low Kick"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 50,
+			"id": "me05-042",
+			"image": "https://assets.tcgdex.net/en/me/me05/042",
+			"key": "id:me05-042",
+			"local_id": "042",
+			"matched": true,
+			"name": "Mankey",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fighting"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:06:33",
+			"attacks": [
+				"Call for Family",
+				"Bite"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 90,
+			"id": "me02.5-144",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/144",
+			"key": "id:me02.5-144",
+			"local_id": "144",
+			"matched": true,
+			"name": "Mawile",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "J",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Metal"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:54:01",
+			"attacks": [
+				"Soothing Melody",
+				"Magical Shot"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 90,
+			"id": "me02-040",
+			"image": "https://assets.tcgdex.net/en/me/me02/040",
+			"key": "id:me02-040",
+			"local_id": "040",
+			"matched": true,
+			"name": "Meloetta",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02",
+			"set_name": "Phantasmal Flames",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Psychic"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:32:59",
+			"attacks": [],
+			"category": "Energy",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "sm1-171",
+			"image": "https://assets.tcgdex.net/en/sm/sm1/171",
+			"key": "id:sm1-171",
+			"local_id": "171",
+			"matched": true,
+			"name": "Metal Energy",
+			"qty": 10,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "sm1",
+			"set_name": "Sun & Moon",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Metal"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Safeguard"
+			],
+			"added": "2026-11-30T18:08:26",
+			"attacks": [
+				"Ghost Eye"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 70,
+			"id": "sv04.5-037",
+			"image": "https://assets.tcgdex.net/en/sv/sv04.5/037",
+			"key": "id:sv04.5-037",
+			"local_id": "037",
+			"matched": true,
+			"name": "Mimikyu",
+			"qty": 1,
+			"rarity": "Rare",
+			"reg_mark": "G",
+			"set_id": "sv04.5",
+			"set_name": "Paldean Fates",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Psychic"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Heal Jamming"
+			],
+			"added": "2026-11-30T17:34:55",
+			"attacks": [
+				"Claw Slash"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 70,
+			"id": "swsh3-81",
+			"image": "https://assets.tcgdex.net/en/swsh/swsh3/81",
+			"key": "id:swsh3-81",
+			"local_id": "81",
+			"matched": true,
+			"name": "Mimikyu",
+			"qty": 1,
+			"rarity": "Rare",
+			"reg_mark": "D",
+			"set_id": "swsh3",
+			"set_name": "Darkness Ablaze",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Psychic"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Fiery Flapping"
+			],
+			"added": "2026-11-30T18:16:30",
+			"attacks": [
+				"Fire Spin"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 120,
+			"id": "30th-011",
+			"image": "https://assets.tcgdex.net/en/me/30th/011",
+			"key": "id:30th-011",
+			"local_id": "011",
+			"matched": true,
+			"name": "Moltres",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "30th",
+			"set_name": "30th Celebration",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fire"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:34:38",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "me02.5-195",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/195",
+			"key": "id:me02.5-195",
+			"local_id": "195",
+			"matched": true,
+			"name": "N's PP Up",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "",
+			"trainer_type": "Item",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:19:16",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "sv04.5-084",
+			"image": "https://assets.tcgdex.net/en/sv/sv04.5/084",
+			"key": "id:sv04.5-084",
+			"local_id": "084",
+			"matched": true,
+			"name": "Nest Ball",
+			"qty": 2,
+			"rarity": "Uncommon",
+			"reg_mark": "G",
+			"set_id": "sv04.5",
+			"set_name": "Paldean Fates",
+			"stage": "",
+			"trainer_type": "Item",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:07:22",
+			"attacks": [
+				"Knickknack Carrying",
+				"Bite"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 70,
+			"id": "me02.5-156",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/156",
+			"key": "id:me02.5-156",
+			"local_id": "156",
+			"matched": true,
+			"name": "Noibat",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Dragon"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:09:43",
+			"attacks": [
+				"Singe",
+				"Heat Blast"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 80,
+			"id": "sv04.5-011",
+			"image": "https://assets.tcgdex.net/en/sv/sv04.5/011",
+			"key": "id:sv04.5-011",
+			"local_id": "011",
+			"matched": true,
+			"name": "Numel",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "G",
+			"set_id": "sv04.5",
+			"set_name": "Paldean Fates",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fire"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:18:44",
+			"attacks": [
+				"Pound",
+				"Low Kick"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Seedot",
+			"hp": 100,
+			"id": "me01-014",
+			"image": "https://assets.tcgdex.net/en/me/me01/014",
+			"key": "id:me01-014",
+			"local_id": "014",
+			"matched": true,
+			"name": "Nuzleaf",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me01",
+			"set_name": "Mega Evolution",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:48:14",
+			"attacks": [
+				"Seed Bomb"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 50,
+			"id": "me02-001",
+			"image": "https://assets.tcgdex.net/en/me/me02/001",
+			"key": "id:me02-001",
+			"local_id": "001",
+			"matched": true,
+			"name": "Oddish",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me02",
+			"set_name": "Phantasmal Flames",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:19:54",
+			"attacks": [
+				"Growl",
+				"Tiny Charge"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 60,
+			"id": "me02-032",
+			"image": "https://assets.tcgdex.net/en/me/me02/032",
+			"key": "id:me02-032",
+			"local_id": "032",
+			"matched": true,
+			"name": "Pawmi",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me02",
+			"set_name": "Phantasmal Flames",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Lightning"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:32:15",
+			"attacks": [
+				"Push Down"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 70,
+			"id": "me02.5-146",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/146",
+			"key": "id:me02.5-146",
+			"local_id": "146",
+			"matched": true,
+			"name": "Pawniard",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Metal"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:47:50",
+			"attacks": [
+				"Volt Tackle"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 70,
+			"id": "30th-024",
+			"image": "https://assets.tcgdex.net/en/me/30th/024",
+			"key": "id:30th-024",
+			"local_id": "024",
+			"matched": true,
+			"name": "Pikachu",
+			"qty": 1,
+			"rarity": "Pikachu Rare",
+			"reg_mark": "J",
+			"set_id": "30th",
+			"set_name": "30th Celebration",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Lightning"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:41:54",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "me03-081",
+			"image": "https://assets.tcgdex.net/en/me/me03/081",
+			"key": "id:me03-081",
+			"local_id": "081",
+			"matched": true,
+			"name": "Poké Pad",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "J",
+			"set_id": "me03",
+			"set_name": "Perfect Order",
+			"stage": "",
+			"trainer_type": "Item",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:19:45",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "sv04.5-088",
+			"image": "https://assets.tcgdex.net/en/sv/sv04.5/088",
+			"key": "id:sv04.5-088",
+			"local_id": "088",
+			"matched": true,
+			"name": "Professor's Research",
+			"qty": 1,
+			"rarity": "Rare",
+			"reg_mark": "G",
+			"set_id": "sv04.5",
+			"set_name": "Paldean Fates",
+			"stage": "",
+			"trainer_type": "Supporter",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:23:45",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "swsh3.5-62",
+			"image": "https://assets.tcgdex.net/en/swsh/swsh3.5/62",
+			"key": "id:swsh3.5-62",
+			"local_id": "62",
+			"matched": true,
+			"name": "Professor's Research (Professor Magnolia)",
+			"qty": 1,
+			"rarity": "Holo Rare",
+			"reg_mark": "D",
+			"set_id": "swsh3.5",
+			"set_name": "Champion's Path",
+			"stage": "",
+			"trainer_type": "Supporter",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:38:37",
+			"attacks": [],
+			"category": "Energy",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "sm1-168",
+			"image": "https://assets.tcgdex.net/en/sm/sm1/168",
+			"key": "id:sm1-168",
+			"local_id": "168",
+			"matched": true,
+			"name": "Psychic Energy",
+			"qty": 9,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "sm1",
+			"set_name": "Sun & Moon",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Psychic"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:28:35",
+			"attacks": [
+				"Electro Fall"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 120,
+			"id": "me01-048",
+			"image": "https://assets.tcgdex.net/en/me/me01/048",
+			"key": "id:me01-048",
+			"local_id": "048",
+			"matched": true,
+			"name": "Raikou",
+			"qty": 2,
+			"rarity": "Rare",
+			"reg_mark": "I",
+			"set_id": "me01",
+			"set_name": "Mega Evolution",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Lightning"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:31:43",
+			"attacks": [
+				"Fossil Beatdown"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 100,
+			"id": "me05-017",
+			"image": "https://assets.tcgdex.net/en/me/me05/017",
+			"key": "id:me05-017",
+			"local_id": "017",
+			"matched": true,
+			"name": "Relicanth",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Water"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:20:25",
+			"attacks": [
+				"Cocky Claw"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 80,
+			"id": "me02-059",
+			"image": "https://assets.tcgdex.net/en/me/me02/059",
+			"key": "id:me02-059",
+			"local_id": "059",
+			"matched": true,
+			"name": "Sableye",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me02",
+			"set_name": "Phantasmal Flames",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Darkness"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:22:31",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "me02-093",
+			"image": "https://assets.tcgdex.net/en/me/me02/093",
+			"key": "id:me02-093",
+			"local_id": "093",
+			"matched": true,
+			"name": "Sacred Charm",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02",
+			"set_name": "Phantasmal Flames",
+			"stage": "",
+			"trainer_type": "Tool",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:01:51",
+			"attacks": [
+				"Nap",
+				"Seed Bomb"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 60,
+			"id": "me01-013",
+			"image": "https://assets.tcgdex.net/en/me/me01/013",
+			"key": "id:me01-013",
+			"local_id": "013",
+			"matched": true,
+			"name": "Seedot",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me01",
+			"set_name": "Mega Evolution",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:31:11",
+			"attacks": [
+				"Controlled Burn",
+				"Bug Out"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 80,
+			"id": "me05-009",
+			"image": "https://assets.tcgdex.net/en/me/me05/009",
+			"key": "id:me05-009",
+			"local_id": "009",
+			"matched": true,
+			"name": "Sizzlipede",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fire"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:21:55",
+			"attacks": [
+				"Tackle",
+				"Bite"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 70,
+			"id": "swsh2-151",
+			"image": "https://assets.tcgdex.net/en/swsh/swsh2/151",
+			"key": "id:swsh2-151",
+			"local_id": "151",
+			"matched": true,
+			"name": "Skwovet",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "D",
+			"set_id": "swsh2",
+			"set_name": "Rebel Clash",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Colorless"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:16:41",
+			"attacks": [
+				"Beat",
+				"Icy Snow"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 90,
+			"id": "me01-035",
+			"image": "https://assets.tcgdex.net/en/me/me01/035",
+			"key": "id:me01-035",
+			"local_id": "035",
+			"matched": true,
+			"name": "Snover",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me01",
+			"set_name": "Mega Evolution",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Water"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:48:54",
+			"attacks": [
+				"Cosmic Beam"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 110,
+			"id": "me02.5-106",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/106",
+			"key": "id:me02.5-106",
+			"local_id": "106",
+			"matched": true,
+			"name": "Solrock",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fighting"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:15:38",
+			"attacks": [
+				"Slap"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 40,
+			"id": "base4-95",
+			"image": "https://assets.tcgdex.net/en/base/base4/95",
+			"key": "id:base4-95",
+			"local_id": "95",
+			"matched": true,
+			"name": "Staryu",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "base4",
+			"set_name": "Base Set 2",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Water"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:04:05",
+			"attacks": [
+				"Crystal Fall"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 130,
+			"id": "me02-026",
+			"image": "https://assets.tcgdex.net/en/me/me02/026",
+			"key": "id:me02-026",
+			"local_id": "026",
+			"matched": true,
+			"name": "Suicune",
+			"qty": 1,
+			"rarity": "Rare",
+			"reg_mark": "I",
+			"set_id": "me02",
+			"set_name": "Phantasmal Flames",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Water"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:10:35",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "me01-130",
+			"image": "https://assets.tcgdex.net/en/me/me01/130",
+			"key": "id:me01-130",
+			"local_id": "130",
+			"matched": true,
+			"name": "Switch",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me01",
+			"set_name": "Mega Evolution",
+			"stage": "",
+			"trainer_type": "Item",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:10:59",
+			"attacks": [],
+			"category": "Trainer",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "swsh12.5-144",
+			"image": "https://assets.tcgdex.net/en/swsh/swsh12.5/144",
+			"key": "id:swsh12.5-144",
+			"local_id": "144",
+			"matched": true,
+			"name": "Switch",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "swsh12.5",
+			"set_name": "Crown Zenith",
+			"stage": "",
+			"trainer_type": "Item",
+			"types": [],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:45:49",
+			"attacks": [
+				"Bind",
+				"Poisonpowder"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 50,
+			"id": "base1-66",
+			"image": "https://assets.tcgdex.net/en/base/base1/66",
+			"key": "id:base1-66",
+			"local_id": "66",
+			"matched": true,
+			"name": "Tangela",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "base1",
+			"set_name": "Base Set",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:23:04",
+			"attacks": [
+				"Deceit",
+				"Torment"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 80,
+			"id": "me02.5-126",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/126",
+			"key": "id:me02.5-126",
+			"local_id": "126",
+			"matched": true,
+			"name": "Team Rocket's Murkrow",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Darkness"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Haphazard Hammer"
+			],
+			"added": "2026-11-30T17:48:02",
+			"attacks": [
+				"Light Punch"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Tinkatink",
+			"hp": 90,
+			"id": "me01-097",
+			"image": "https://assets.tcgdex.net/en/me/me01/097",
+			"key": "id:me01-097",
+			"local_id": "097",
+			"matched": true,
+			"name": "Tinkatuff",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me01",
+			"set_name": "Mega Evolution",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Metal"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:03:35",
+			"attacks": [
+				"Pound"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 50,
+			"id": "sv08-070",
+			"image": "https://assets.tcgdex.net/en/sv/sv08/070",
+			"key": "id:sv08-070",
+			"local_id": "070",
+			"matched": true,
+			"name": "Togepi",
+			"qty": 2,
+			"rarity": "Common",
+			"reg_mark": "H",
+			"set_id": "sv08",
+			"set_name": "Surging Sparks",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Psychic"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:05:42",
+			"attacks": [
+				"Slight Intrusion"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 80,
+			"id": "me02.5-041",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/041",
+			"key": "id:me02.5-041",
+			"local_id": "041",
+			"matched": true,
+			"name": "Totodile",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Water"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [
+				"Aerial Draw"
+			],
+			"added": "2026-11-30T17:31:29",
+			"attacks": [
+				"Feather Rondo"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Trumbeak",
+			"hp": 150,
+			"id": "me05-068",
+			"image": "https://assets.tcgdex.net/en/me/me05/068",
+			"key": "id:me05-068",
+			"local_id": "068",
+			"matched": true,
+			"name": "Toucannon",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Stage2",
+			"trainer_type": "",
+			"types": [
+				"Colorless"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:46:57",
+			"attacks": [
+				"Pow-Pow Punching"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 30,
+			"id": "me01-071",
+			"image": "https://assets.tcgdex.net/en/me/me01/071",
+			"key": "id:me01-071",
+			"local_id": "071",
+			"matched": true,
+			"name": "Tyrogue",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me01",
+			"set_name": "Mega Evolution",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Fighting"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:32:50",
+			"attacks": [
+				"Water Gun",
+				"Wave Splash"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 130,
+			"id": "me05-015",
+			"image": "https://assets.tcgdex.net/en/me/me05/015",
+			"key": "id:me05-015",
+			"local_id": "015",
+			"matched": true,
+			"name": "Wailmer",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "J",
+			"set_id": "me05",
+			"set_name": "Pitch Black",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Water"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:33:41",
+			"attacks": [
+				"Withdraw",
+				"Bite"
+			],
+			"category": "Pokemon",
+			"evolve_from": "Squirtle",
+			"hp": 70,
+			"id": "base1-42",
+			"image": "https://assets.tcgdex.net/en/base/base1/42",
+			"key": "id:base1-42",
+			"local_id": "42",
+			"matched": true,
+			"name": "Wartortle",
+			"qty": 1,
+			"rarity": "Uncommon",
+			"reg_mark": "",
+			"set_id": "base1",
+			"set_name": "Base Set",
+			"stage": "Stage1",
+			"trainer_type": "",
+			"types": [
+				"Water"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T18:37:50",
+			"attacks": [],
+			"category": "Energy",
+			"evolve_from": "",
+			"hp": 0,
+			"id": "sm1-166",
+			"image": "https://assets.tcgdex.net/en/sm/sm1/166",
+			"key": "id:sm1-166",
+			"local_id": "166",
+			"matched": true,
+			"name": "Water Energy",
+			"qty": 9,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "sm1",
+			"set_name": "Sun & Moon",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Water"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:50:55",
+			"attacks": [
+				"Poison Sting"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 40,
+			"id": "lc-99",
+			"image": "https://assets.tcgdex.net/en/lc/lc/99",
+			"key": "id:lc-99",
+			"local_id": "99",
+			"matched": true,
+			"name": "Weedle",
+			"qty": 2,
+			"rarity": "Common",
+			"reg_mark": "",
+			"set_id": "lc",
+			"set_name": "Legendary Collection",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		},
+		{
+			"abilities": [],
+			"added": "2026-11-30T17:55:33",
+			"attacks": [
+				"Bug Bite"
+			],
+			"category": "Pokemon",
+			"evolve_from": "",
+			"hp": 60,
+			"id": "me02.5-011",
+			"image": "https://assets.tcgdex.net/en/me/me02.5/011",
+			"key": "id:me02.5-011",
+			"local_id": "011",
+			"matched": true,
+			"name": "Wurmple",
+			"qty": 1,
+			"rarity": "Common",
+			"reg_mark": "I",
+			"set_id": "me02.5",
+			"set_name": "Ascended Heroes",
+			"stage": "Basic",
+			"trainer_type": "",
+			"types": [
+				"Grass"
+			],
+			"u": 0
+		}
+	],
+	"deleted": {
+		"id:lc-67": 1796139670051
+	},
+	"version": 1
+}

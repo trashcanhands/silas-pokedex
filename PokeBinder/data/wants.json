@@ -1,0 +1,438 @@
+{
+	"deleted": {},
+	"version": 1,
+	"wants": [
+		{
+			"deck": "3",
+			"found": 0,
+			"name": "Abomasnow",
+			"target": 1,
+			"u": 0,
+			"wid": "s7a7e37cb3ca12f"
+		},
+		{
+			"deck": "2",
+			"found": 0,
+			"name": "Alakazam ex|Alakazam",
+			"target": 1,
+			"u": 0,
+			"wid": "s334d0622e8f945"
+		},
+		{
+			"deck": "3",
+			"found": 0,
+			"name": "Beedrill",
+			"target": 1,
+			"u": 0,
+			"wid": "s0ffc7adf60092d"
+		},
+		{
+			"deck": "2",
+			"found": 0,
+			"name": "Blastoise ex|Blastoise",
+			"target": 1,
+			"u": 0,
+			"wid": "s52cf5300ed1238"
+		},
+		{
+			"deck": "Any",
+			"found": 0,
+			"name": "Boss's Orders",
+			"target": 2,
+			"u": 0,
+			"wid": "s75a0edc44cf78d"
+		},
+		{
+			"deck": "3",
+			"found": 0,
+			"name": "Centiskorch",
+			"target": 1,
+			"u": 0,
+			"wid": "s24506f030ae341"
+		},
+		{
+			"deck": "3",
+			"found": 0,
+			"name": "Charjabug",
+			"target": 1,
+			"u": 0,
+			"wid": "sfd68d2b7f2802c"
+		},
+		{
+			"deck": "3",
+			"found": 0,
+			"name": "Cherrim",
+			"target": 1,
+			"u": 0,
+			"wid": "sf0129ae815f5f8"
+		},
+		{
+			"deck": "2",
+			"found": 0,
+			"name": "Corphish",
+			"target": 1,
+			"u": 0,
+			"wid": "s6388c3644c34bf"
+		},
+		{
+			"deck": "2",
+			"found": 0,
+			"name": "Cosmog",
+			"target": 2,
+			"u": 0,
+			"wid": "sfe0100d421dd77"
+		},
+		{
+			"deck": "2",
+			"found": 0,
+			"name": "Croconaw",
+			"target": 1,
+			"u": 0,
+			"wid": "s39b8eadf92f48f"
+		},
+		{
+			"deck": "1",
+			"found": 1,
+			"name": "Drilbur",
+			"target": 2,
+			"u": 0,
+			"wid": "s1b7992eff8a48d"
+		},
+		{
+			"deck": "1",
+			"found": 0,
+			"name": "Eelektross",
+			"target": 1,
+			"u": 0,
+			"wid": "saa21111b18e59c"
+		},
+		{
+			"deck": "1",
+			"found": 3,
+			"name": "Electrike",
+			"target": 3,
+			"u": 0,
+			"wid": "sa4d0b6884805bd"
+		},
+		{
+			"deck": "Any",
+			"found": 1,
+			"name": "Energy Retrieval",
+			"target": 3,
+			"u": 0,
+			"wid": "s82df0ee674fd98"
+		},
+		{
+			"deck": "3",
+			"found": 0,
+			"name": "Ethan's Magcargo",
+			"target": 1,
+			"u": 0,
+			"wid": "s4414abbd32b809"
+		},
+		{
+			"deck": "3",
+			"found": 1,
+			"name": "Exeggutor",
+			"target": 1,
+			"u": 0,
+			"wid": "s628c6ac2e070e9"
+		},
+		{
+			"deck": "3",
+			"found": 0,
+			"name": "Gloom",
+			"target": 1,
+			"u": 0,
+			"wid": "s1d9de441afd0d7"
+		},
+		{
+			"deck": "Any",
+			"found": 1,
+			"name": "Great Ball",
+			"target": 3,
+			"u": 0,
+			"wid": "s0bf8839c31b9ac"
+		},
+		{
+			"deck": "Any",
+			"found": 0,
+			"name": "Greedent ex",
+			"target": 1,
+			"u": 0,
+			"wid": "s407b1d005d9c4a"
+		},
+		{
+			"deck": "1",
+			"found": 1,
+			"name": "Hariyama",
+			"target": 1,
+			"u": 0,
+			"wid": "s24c5a616dee16e"
+		},
+		{
+			"deck": "2",
+			"found": 1,
+			"name": "Haunter",
+			"target": 1,
+			"u": 0,
+			"wid": "s7992eb247e0e7d"
+		},
+		{
+			"deck": "1",
+			"found": 0,
+			"name": "Hitmonchan|Hitmonlee",
+			"target": 1,
+			"u": 0,
+			"wid": "s1af0cbbb2326d4"
+		},
+		{
+			"deck": "Any",
+			"found": 3,
+			"name": "Iono",
+			"target": 3,
+			"u": 0,
+			"wid": "s49b31838d73522"
+		},
+		{
+			"deck": "3",
+			"found": 0,
+			"name": "Ivysaur",
+			"target": 1,
+			"u": 0,
+			"wid": "s5347fb75aefb18"
+		},
+		{
+			"deck": "2",
+			"found": 1,
+			"name": "Kadabra",
+			"target": 1,
+			"u": 0,
+			"wid": "s4e0b3fad6090ec"
+		},
+		{
+			"deck": "3",
+			"found": 0,
+			"name": "Lampent",
+			"target": 1,
+			"u": 0,
+			"wid": "sefce38c58a69fd"
+		},
+		{
+			"deck": "3",
+			"found": 1,
+			"name": "Litwick",
+			"target": 1,
+			"u": 0,
+			"wid": "s5f458d6304f2e2"
+		},
+		{
+			"deck": "3",
+			"found": 1,
+			"name": "Lombre",
+			"target": 1,
+			"u": 0,
+			"wid": "s9538481d84a859"
+		},
+		{
+			"deck": "3",
+			"found": 0,
+			"name": "Lotad",
+			"target": 1,
+			"u": 0,
+			"wid": "s8d1b488e9c6da1"
+		},
+		{
+			"deck": "2",
+			"found": 0,
+			"name": "Lunala|Solgaleo",
+			"target": 1,
+			"u": 0,
+			"wid": "s3951c8e07ddfa9"
+		},
+		{
+			"deck": "Any",
+			"found": 2,
+			"name": "Nest Ball",
+			"target": 3,
+			"u": 0,
+			"wid": "seda95160006975"
+		},
+		{
+			"deck": "3",
+			"found": 1,
+			"name": "Numel",
+			"target": 1,
+			"u": 0,
+			"wid": "sfbad888cf04707"
+		},
+		{
+			"deck": "3",
+			"found": 1,
+			"name": "Nuzleaf",
+			"target": 1,
+			"u": 0,
+			"wid": "s04bb8b0400f443"
+		},
+		{
+			"deck": "1",
+			"found": 0,
+			"name": "Pawmo",
+			"target": 1,
+			"u": 0,
+			"wid": "s31c8687cb11d55"
+		},
+		{
+			"deck": "1",
+			"found": 0,
+			"name": "Pawmot",
+			"target": 1,
+			"u": 0,
+			"wid": "sa802400f6926aa"
+		},
+		{
+			"deck": "Any",
+			"found": 0,
+			"name": "Poké Ball",
+			"target": 3,
+			"u": 0,
+			"wid": "se240d2599910fc"
+		},
+		{
+			"deck": "2",
+			"found": 0,
+			"name": "Popplio",
+			"target": 1,
+			"u": 0,
+			"wid": "s2f72afce2608f4"
+		},
+		{
+			"deck": "Any",
+			"found": 0,
+			"name": "Potion",
+			"target": 3,
+			"u": 0,
+			"wid": "s425f26d30714a8"
+		},
+		{
+			"deck": "2",
+			"found": 0,
+			"name": "Primarina",
+			"target": 1,
+			"u": 0,
+			"wid": "s8a70caa257c1c3"
+		},
+		{
+			"deck": "1",
+			"found": 0,
+			"name": "Primeape",
+			"target": 1,
+			"u": 0,
+			"wid": "s43ccf54b4714d6"
+		},
+		{
+			"deck": "Any",
+			"found": 1,
+			"name": "Professor's Research",
+			"target": 3,
+			"u": 0,
+			"wid": "sf0adebe6a9ef19"
+		},
+		{
+			"deck": "2",
+			"found": 0,
+			"name": "Psyduck",
+			"target": 1,
+			"u": 0,
+			"wid": "sb9bcc915f50e0c"
+		},
+		{
+			"deck": "1",
+			"found": 0,
+			"name": "Raichu",
+			"target": 1,
+			"u": 0,
+			"wid": "s7c7f1030b229a2"
+		},
+		{
+			"deck": "Any",
+			"found": 0,
+			"name": "Rare Candy",
+			"target": 3,
+			"u": 0,
+			"wid": "sb7323305b5814f"
+		},
+		{
+			"deck": "2",
+			"found": 0,
+			"name": "Shuppet",
+			"target": 2,
+			"u": 0,
+			"wid": "s25d990f83b5bde"
+		},
+		{
+			"deck": "2",
+			"found": 0,
+			"name": "Squirtle",
+			"target": 1,
+			"u": 0,
+			"wid": "sf88c299d6f56e8"
+		},
+		{
+			"deck": "2",
+			"found": 0,
+			"name": "Starmie",
+			"target": 1,
+			"u": 0,
+			"wid": "s8c73573cd873a3"
+		},
+		{
+			"deck": "Any",
+			"found": 2,
+			"name": "Switch",
+			"target": 3,
+			"u": 0,
+			"wid": "s3514c3fe29731d"
+		},
+		{
+			"deck": "3",
+			"found": 0,
+			"name": "Tangrowth",
+			"target": 1,
+			"u": 0,
+			"wid": "sf6ab2eb0a79c31"
+		},
+		{
+			"deck": "1",
+			"found": 0,
+			"name": "Tynamo",
+			"target": 2,
+			"u": 0,
+			"wid": "s7b072b8ae00cf9"
+		},
+		{
+			"deck": "Any",
+			"found": 0,
+			"name": "Ultra Ball",
+			"target": 3,
+			"u": 0,
+			"wid": "s5b3dd7ce7f32c6"
+		},
+		{
+			"deck": "3",
+			"found": 0,
+			"name": "Venusaur ex|Venusaur",
+			"target": 1,
+			"u": 0,
+			"wid": "s63758767ba3022"
+		},
+		{
+			"deck": "2",
+			"found": 0,
+			"name": "Wailord",
+			"target": 1,
+			"u": 0,
+			"wid": "s6b37a8b3b6eb0c"
+		}
+	]
+}

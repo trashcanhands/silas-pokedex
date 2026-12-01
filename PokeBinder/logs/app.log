@@ -1,0 +1,87 @@
+[2026-11-30T16:36:06] PokeBinder started on Godot 4.7.2-stable (official)
+[2026-11-30T16:36:06] Loaded 0 card entries and 54 want entries from res://data
+[2026-11-30T16:37:56] PokeBinder started on Godot 4.7.2-stable (official)
+[2026-11-30T16:37:56] Loaded 0 card entries and 54 want entries from res://data
+[2026-11-30T16:41:20] PokeBinder started on Godot 4.7.2-stable (official)
+[2026-11-30T16:41:20] Loaded 0 card entries and 54 want entries from res://data
+[2026-11-30T16:41:54] PokeBinder started on Godot 4.7.2-stable (official)
+[2026-11-30T16:41:54] Loaded 0 card entries and 54 want entries from res://data
+[2026-11-30T16:53:20] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-11-30T16:53:20] Loaded 0 card entries and 54 want entries from res://data
+[2026-11-30T17:18:24] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards/sv04.5-052
+[2026-11-30T17:19:44] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards/me02-032
+[2026-11-30T17:30:44] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards/lc-68
+[2026-11-30T17:30:46] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards/lc-68
+[2026-11-30T17:33:23] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards/base4-63
+[2026-11-30T17:33:24] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards/base4-63
+[2026-11-30T17:33:25] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards/base4-63
+[2026-11-30T17:33:26] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards/base4-63
+[2026-11-30T17:33:27] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards/base4-63
+[2026-11-30T17:42:22] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards?name=tangela
+[2026-11-30T17:56:24] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards/svp-214
+[2026-11-30T17:56:26] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards/svp-214
+[2026-11-30T18:02:05] network problem (result 0, HTTP 404): https://assets.tcgdex.net/en/sv/sv04/094/low.png
+[2026-11-30T18:03:44] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards?name=Suicune
+[2026-11-30T18:05:30] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/xy/xy4/15/low.png
+[2026-11-30T18:05:30] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/neo/neo1/81/low.png
+[2026-11-30T18:05:30] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/me/me02.5/041/low.png
+[2026-11-30T18:05:30] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/neo/neo4/85/low.png
+[2026-11-30T18:05:30] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/sv/sv05/039/low.png
+[2026-11-30T18:05:30] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/swsh/swsh8/55/low.png
+[2026-11-30T18:05:31] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/hgss/hgss1/86/low.png
+[2026-11-30T18:05:31] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/neo/neo1/80/low.png
+[2026-11-30T18:05:31] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/ex/ex5/79/low.png
+[2026-11-30T18:05:31] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/ex/ex10/78/low.png
+[2026-11-30T18:05:31] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/ecard/ecard1/134/low.png
+[2026-11-30T18:05:31] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/ecard/ecard1/135/low.png
+[2026-11-30T18:05:31] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/dp/dp2/106/low.png
+[2026-11-30T18:05:31] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/col/col1/74/low.png
+[2026-11-30T18:05:31] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/ex/ex15/67/low.png
+[2026-11-30T18:05:34] network problem (result 0, HTTP 503): https://assets.tcgdex.net/en/me/me02.5/041/high.png
+[2026-11-30T18:08:16] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards?name=Mimikyu
+[2026-11-30T18:09:30] network problem (result 0, HTTP 404): https://assets.tcgdex.net/en/xy/dc1/1/low.png
+[2026-11-30T18:24:54] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards?name=Iono
+[2026-11-30T18:31:20] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-11-30T18:31:20] Renamed 9 energy entries
+[2026-11-30T18:31:20] Loaded 110 card entries and 54 want entries from res://data
+[2026-11-30T18:33:17] network problem (result 0, HTTP 503): https://api.tcgdex.net/v2/en/cards?name=Lightning%20Energy
+[2026-11-30T18:51:33] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-11-30T18:51:33] Loaded 110 card entries and 54 want entries from res://data
+[2026-11-30T18:51:58] Added move names to 110 cards
+[2026-11-30T18:55:43] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-11-30T18:55:43] Loaded 110 card entries and 54 want entries from res://data
+[2026-11-30T18:56:28] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-11-30T18:56:28] Loaded 110 card entries and 54 want entries from res://data
+[2026-11-30T19:04:29] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-11-30T19:04:29] Loaded 110 card entries and 54 want entries from res://data
+[2026-11-30T19:14:30] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-11-30T19:14:31] Loaded 110 card entries and 54 want entries from res://data
+[2026-11-30T19:15:00] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-11-30T19:15:00] Loaded 110 card entries and 54 want entries from res://data
+[2026-11-30T19:15:26] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-11-30T19:15:26] Loaded 110 card entries and 54 want entries from res://data
+[2026-11-30T19:16:23] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-11-30T19:16:23] Loaded 110 card entries and 54 want entries from res://data
+[2026-11-30T19:41:56] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-11-30T19:41:56] Loaded 110 card entries and 54 want entries from res://data
+[2026-12-01T08:28:55] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-12-01T08:28:55] Loaded 110 card entries and 54 want entries from res://data
+[2026-12-01T08:31:45] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-12-01T08:31:45] Loaded 110 card entries and 54 want entries from res://data
+[2026-12-01T08:33:55] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-12-01T08:33:55] Loaded 110 card entries and 54 want entries from res://data
+[2026-12-01T08:44:38] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-12-01T08:44:38] Loaded 111 card entries and 53 want entries from res://data
+[2026-12-01T09:26:36] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-12-01T09:26:36] Loaded 110 card entries and 54 want entries from res://data
+[2026-12-01T09:51:42] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-12-01T09:51:42] Loaded 110 card entries and 54 want entries from res://data
+[2026-12-01T10:19:50] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-12-01T10:19:50] Loaded 110 card entries and 54 want entries from res://data
+[2026-12-01T10:20:32] Sync turned on (new binder)
+[2026-12-01T10:36:00] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-12-01T10:36:00] Loaded 110 card entries and 54 want entries from res://data
+[2026-12-01T10:39:47] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-12-01T10:39:47] Loaded 110 card entries and 54 want entries from res://data
+[2026-12-01T11:45:44] Silas's Pokedex started on Godot 4.7.2-stable (official)
+[2026-12-01T11:45:44] Loaded 110 card entries and 54 want entries from res://data

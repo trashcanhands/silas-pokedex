@@ -6,66 +6,58 @@ const AppLog = preload("res://scripts/applog.gd")
 const ListParser = preload("res://scripts/list_parser.gd")
 
 const STARTER_WANTS := [
-	["Abomasnow", 1, "3"],
-	["Alakazam ex|Alakazam", 1, "2"],
-	["Beedrill", 1, "3"],
-	["Blastoise ex|Blastoise", 1, "2"],
-	["Boss's Orders", 2, "Any"],
-	["Centiskorch", 1, "3"],
-	["Charjabug", 1, "3"],
-	["Cherrim", 1, "3"],
-	["Corphish", 1, "2"],
-	["Cosmog", 2, "2"],
-	["Croconaw", 1, "2"],
-	["Drilbur", 2, "1"],
-	["Eelektross", 1, "1"],
-	["Electrike", 3, "1"],
-	["Energy Retrieval", 3, "Any"],
-	["Ethan's Magcargo", 1, "3"],
-	["Exeggutor", 1, "3"],
-	["Gloom", 1, "3"],
-	["Great Ball", 3, "Any"],
-	["Greedent ex", 1, "Any"],
-	["Hariyama", 1, "1"],
-	["Haunter", 1, "2"],
-	["Hitmonchan|Hitmonlee", 1, "1"],
-	["Iono", 3, "Any"],
-	["Ivysaur", 1, "3"],
-	["Kadabra", 1, "2"],
-	["Lampent", 1, "3"],
-	["Litwick", 1, "3"],
-	["Lombre", 1, "3"],
-	["Lotad", 1, "3"],
-	["Lunala|Solgaleo", 1, "2"],
-	["Nest Ball", 3, "Any"],
-	["Numel", 1, "3"],
-	["Nuzleaf", 1, "3"],
-	["Pawmo", 1, "1"],
-	["Pawmot", 1, "1"],
-	["Poké Ball", 3, "Any"],
-	["Popplio", 1, "2"],
-	["Potion", 3, "Any"],
-	["Primarina", 1, "2"],
-	["Primeape", 1, "1"],
-	["Professor's Research", 3, "Any"],
-	["Psyduck", 1, "2"],
-	["Raichu", 1, "1"],
-	["Rare Candy", 3, "Any"],
-	["Shuppet", 2, "2"],
-	["Squirtle", 1, "2"],
-	["Starmie", 1, "2"],
-	["Switch", 3, "Any"],
-	["Tangrowth", 1, "3"],
-	["Tynamo", 2, "1"],
-	["Ultra Ball", 3, "Any"],
-	["Venusaur ex|Venusaur", 1, "3"],
-	["Wailord", 1, "2"],
+	["Abomasnow", 1, "2", "s7a7e37cb3ca12f"],
+	["Alakazam ex|Alakazam", 1, "4", "s334d0622e8f945"],
+	["Blastoise ex|Blastoise", 1, "2", "s52cf5300ed1238"],
+	["Boss's Orders", 2, "Any", "s75a0edc44cf78d"],
+	["Corphish", 1, "4", "s6388c3644c34bf"],
+	["Cosmog", 1, "2", "sfe0100d421dd77"],
+	["Croconaw", 1, "2", "s39b8eadf92f48f"],
+	["Drilbur", 1, "1", "s1b7992eff8a48d"],
+	["Electrike", 3, "1", "sa4d0b6884805bd"],
+	["Energy Retrieval", 3, "Any", "s82df0ee674fd98"],
+	["Exeggutor", 1, "3", "s628c6ac2e070e9"],
+	["Gloom", 1, "3", "s1d9de441afd0d7"],
+	["Great Ball", 3, "Any", "s0bf8839c31b9ac"],
+	["Hariyama", 1, "1", "s24c5a616dee16e"],
+	["Haunter", 1, "4", "s7992eb247e0e7d"],
+	["Iono", 3, "Any", "s49b31838d73522"],
+	["Ivysaur", 1, "3", "s5347fb75aefb18"],
+	["Kadabra", 1, "4", "s4e0b3fad6090ec"],
+	["Lampent", 1, "3", "sefce38c58a69fd"],
+	["Litwick", 1, "3", "s5f458d6304f2e2"],
+	["Lombre", 1, "3", "s9538481d84a859"],
+	["Lotad", 1, "3", "s8d1b488e9c6da1"],
+	["Lunala|Solgaleo", 1, "4", "s3951c8e07ddfa9"],
+	["Nest Ball", 3, "Any", "seda95160006975"],
+	["Numel", 1, "3", "sfbad888cf04707"],
+	["Nuzleaf", 1, "3", "s04bb8b0400f443"],
+	["Pawmo", 1, "1", "s31c8687cb11d55"],
+	["Poké Ball", 3, "Any", "se240d2599910fc"],
+	["Popplio", 1, "2", "s2f72afce2608f4"],
+	["Potion", 3, "Any", "s425f26d30714a8"],
+	["Primeape", 1, "1", "s43ccf54b4714d6"],
+	["Professor's Research", 3, "Any", "sf0adebe6a9ef19"],
+	["Psyduck", 1, "2", "sb9bcc915f50e0c"],
+	["Raichu", 1, "1", "s7c7f1030b229a2"],
+	["Rare Candy", 3, "Any", "sb7323305b5814f"],
+	["Shuppet", 2, "4", "s25d990f83b5bde"],
+	["Squirtle", 1, "2", "sf88c299d6f56e8"],
+	["Starmie", 1, "2", "s8c73573cd873a3"],
+	["Switch", 3, "Any", "s3514c3fe29731d"],
+	["Tynamo", 1, "1", "s7b072b8ae00cf9"],
+	["Ultra Ball", 3, "Any", "s5b3dd7ce7f32c6"],
+	["Venusaur ex|Venusaur", 1, "3", "s63758767ba3022"],
+	["Vullaby", 1, "4", "wyt3ianb8b3vcex"],
+	["Wailord", 1, "2", "s6b37a8b3b6eb0c"],
+	["Water Energy", 4, "2", "wcri7f8bjfhsssj"],
 ]
 
 var cards: Dictionary = {}
 var wants: Array = []
 var deleted: Dictionary = {}
 var wants_deleted: Dictionary = {}
+var clock_max := 0
 var data_dir := ""
 
 
@@ -118,6 +110,7 @@ func _load() -> void:
 	else:
 		reset_wants(false)
 		save()
+	_scan_stamps()
 	_fix_energy_names()
 	AppLog.write("Loaded %d card entries and %d want entries from %s" % [cards.size(), wants.size(), data_dir])
 
@@ -166,19 +159,40 @@ static func now_ms() -> int:
 	return int(Time.get_unix_time_from_system() * 1000.0)
 
 
+func tick() -> int:
+	clock_max = maxi(now_ms(), clock_max + 1)
+	return clock_max
+
+
+func see_stamp(u: int) -> void:
+	if u > clock_max:
+		clock_max = u
+
+
+func _scan_stamps() -> void:
+	for c in cards.values():
+		see_stamp(int(c.get("u", 0)))
+	for k in deleted:
+		see_stamp(int(deleted[k]))
+	for w in wants:
+		see_stamp(int(w.get("u", 0)))
+	for k in wants_deleted:
+		see_stamp(int(wants_deleted[k]))
+
+
 func touch(key: String) -> void:
 	if cards.has(key):
-		cards[key]["u"] = now_ms()
+		cards[key]["u"] = tick()
 		deleted.erase(key)
 
 
 func _tomb(key: String) -> void:
 	cards.erase(key)
-	deleted[key] = now_ms()
+	deleted[key] = tick()
 
 
 func _touch_want(w: Dictionary) -> void:
-	w["u"] = now_ms()
+	w["u"] = tick()
 	wants_deleted.erase(str(w.get("wid", "")))
 
 
@@ -413,7 +427,7 @@ func remove_want(index: int) -> void:
 		var wid := str(wants[index].get("wid", ""))
 		wants.remove_at(index)
 		if wid != "":
-			wants_deleted[wid] = now_ms()
+			wants_deleted[wid] = tick()
 		notify()
 
 
@@ -421,10 +435,10 @@ func reset_wants(emit := true) -> void:
 	for old in wants:
 		var old_wid := str(old.get("wid", ""))
 		if old_wid != "":
-			wants_deleted[old_wid] = now_ms()
+			wants_deleted[old_wid] = tick()
 	wants = []
 	for row in STARTER_WANTS:
-		var w := {"name": row[0], "target": row[1], "deck": row[2]}
+		var w := {"name": row[0], "target": row[1], "deck": row[2], "wid": row[3]}
 		_prep_want(w)
 		wants.append(w)
 	_assign_wids(wants)
@@ -512,13 +526,13 @@ func import_text(text: String) -> int:
 		fresh[key] = c
 	for old_key in cards.keys():
 		if not fresh.has(old_key):
-			deleted[str(old_key)] = now_ms()
+			deleted[str(old_key)] = tick()
 	cards = fresh
 	for key in cards.keys():
 		touch(str(key))
 	if typeof(data.get("wants")) == TYPE_ARRAY:
 		for old in wants:
-			wants_deleted[str(old.get("wid", ""))] = now_ms()
+			wants_deleted[str(old.get("wid", ""))] = tick()
 		wants = []
 		for item in data["wants"]:
 			if typeof(item) == TYPE_DICTIONARY:
@@ -609,6 +623,7 @@ func merge_remote(remote: Variant) -> Dictionary:
 		var key := str(rec["key"])
 		seen[key] = true
 		var ru := int(rec.get("u", 0))
+		see_stamp(ru)
 		var lu := _local_card_u(key)
 		if ru > lu:
 			if rec.get("del", false):
@@ -624,6 +639,14 @@ func merge_remote(remote: Variant) -> Dictionary:
 				patch["cards/" + str(enc)] = _card_record(key)
 			else:
 				patch["cards/" + str(enc)] = {"key": key, "del": true, "u": lu}
+		elif cards.has(key) and not rec.get("del", false):
+			var rq := int(rec.get("qty", 1))
+			var lq := int(cards[key]["qty"])
+			if rq > lq:
+				cards[key]["qty"] = rq
+				changed_local = true
+			elif lq > rq:
+				patch["cards/" + str(enc)] = _card_record(key)
 	for key in cards.keys():
 		if not seen.has(key):
 			patch["cards/" + enc_key(str(key))] = _card_record(str(key))
@@ -645,6 +668,7 @@ func merge_remote(remote: Variant) -> Dictionary:
 			continue
 		wseen[wid] = true
 		var ru := int(rec.get("u", 0))
+		see_stamp(ru)
 		var lu := -1
 		if by_wid.has(wid):
 			lu = int(by_wid[wid].get("u", 0))
@@ -677,6 +701,14 @@ func merge_remote(remote: Variant) -> Dictionary:
 				patch["wants/" + wid] = _want_record(by_wid[wid])
 			else:
 				patch["wants/" + wid] = {"wid": wid, "del": true, "u": lu}
+		elif by_wid.has(wid) and not rec.get("del", false):
+			var rf := int(rec.get("found", 0))
+			var lf := int(by_wid[wid].get("found", 0))
+			if rf > lf:
+				by_wid[wid]["found"] = rf
+				changed_local = true
+			elif lf > rf:
+				patch["wants/" + wid] = _want_record(by_wid[wid])
 	for wid in by_wid.keys():
 		if not wseen.has(wid):
 			patch["wants/" + str(wid)] = _want_record(by_wid[wid])

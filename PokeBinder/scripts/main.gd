@@ -1328,7 +1328,7 @@ func _build_want_page() -> Control:
 	want_tree.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	want_tree.column_title_clicked.connect(_on_want_title_clicked)
 	want_tree.set_column_expand(0, false)
-	want_tree.set_column_custom_minimum_width(0, 34 if phone else 44)
+	want_tree.set_column_custom_minimum_width(0, 44 if phone else 56)
 	want_tree.set_column_expand_ratio(1, 4)
 	want_tree.set_column_expand(2, false)
 	want_tree.set_column_custom_minimum_width(2, 56 if phone else 80)
@@ -1415,6 +1415,9 @@ func _refresh_wants() -> void:
 		var it := want_tree.create_item(root)
 		var done: bool = row["done"]
 		it.set_text(0, "OK" if done else "")
+		it.set_text_overrun_behavior(0, TextServer.OVERRUN_NO_TRIMMING)
+		if phone:
+			it.set_custom_font_size(0, 12)
 		it.set_custom_color(0, ACCENT)
 		it.set_text(1, str(row["name"]).replace("|", " / "))
 		it.set_text(2, str(row["have"]))

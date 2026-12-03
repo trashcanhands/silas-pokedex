@@ -84,6 +84,7 @@ func _notification(what: int) -> void:
 	if link == "":
 		return
 	if what == NOTIFICATION_APPLICATION_RESUMED or what == NOTIFICATION_APPLICATION_FOCUS_IN:
+		await get_tree().create_timer(1.5).timeout
 		check()
 	elif what == NOTIFICATION_APPLICATION_PAUSED or what == NOTIFICATION_APPLICATION_FOCUS_OUT:
 		if not push_timer.is_stopped():
@@ -212,7 +213,8 @@ func _req(path: String, method: int, body: String) -> Dictionary:
 	var code: int = res[1]
 	var bytes: PackedByteArray = res[3]
 	if result != HTTPRequest.RESULT_SUCCESS:
-		return {"ok": false, "msg": "Couldn't reach the internet. Will try again."}
+		var names := {2: "can't connect", 3: "can't find the server name", 4: "connection error", 5: "secure connection failed", 6: "no response", 9: "request failed", 13: "timed out"}
+		return {"ok": false, "msg": "Couldn't reach the internet (code %d: %s). Will try again." % [result, names.get(result, "other")]}
 	if code == 401 or code == 403:
 		return {"ok": false, "msg": "Firebase refused. Check the database Rules step."}
 	if code == 404:
